@@ -1,6 +1,6 @@
 cask "magic-switch" do
-  version "3.4.1"
-  sha256 "48bdcc4166e33885da3d2bc8e3ef6c52f5cd13e447468d392b5f7324899155be"
+  version "3.5.0"
+  sha256 "42c42fbe9b1c4db280d00c21e8d455962c385c0d30f201e3349a78e1ec9199e3"
 
   url "https://github.com/MegaManSec/magic-switch/releases/download/v#{version}/app.zip"
   name "Magic Switch"
